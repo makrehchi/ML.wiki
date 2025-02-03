@@ -99,6 +99,33 @@ Loss Functions
 - Selecting the right loss function depends on the type of problem and data characteristics.
 - Understanding loss behavior is crucial for debugging and improving model performance.
 
+Is the Loss Function Estimated on Training Data or Test Data?
+The loss function is primarily computed on the training data during the model training process. However, it is also evaluated on the validation and test data to assess model performance. Here’s how it applies to different stages of machine learning:
+
+1. Training Phase (Training Loss)
+During training, the loss function is computed using the training data.
+It measures how well the model fits the training set and guides the optimization process.
+The goal is to minimize this training loss using optimization algorithms like gradient descent.
+
+model.fit(X_train, y_train)  # Loss is computed on training data
+
+2. Validation Phase (Validation Loss)
+During training, the model is evaluated on a separate validation set (not used in training).
+The validation loss helps monitor how well the model generalizes.
+If the validation loss starts increasing while training loss decreases, overfitting is occurring.
+
+Example: Validation loss is monitored to avoid overfitting
+history = model.fit(X_train, y_train, validation_data=(X_val, y_val))
+
+3. Testing Phase (Test Loss)
+After training is complete, the model is evaluated on the test data.
+The test loss provides an estimate of real-world model performance.
+It is not used for tuning parameters but serves as a final assessment.
+
+Example: Test loss is computed after training
+test_loss = model.evaluate(X_test, y_test)
+
+
 Example for each type of loss function:
 ------------------------------------------- 
 
@@ -205,4 +232,12 @@ Example for each type of loss function:
 
 #### **Hinge Loss**:
 - Building an SVM for classifying toxic vs. non-toxic comments.
+
+
+
+
+
+
+
+
 
