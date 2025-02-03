@@ -99,8 +99,10 @@ Loss Functions
 - Selecting the right loss function depends on the type of problem and data characteristics.
 - Understanding loss behavior is crucial for debugging and improving model performance.
 
-Is the Loss Function Estimated on Training Data or Test Data?
-The loss function is primarily computed on the training data during the model training process. However, it is also evaluated on the validation and test data to assess model performance. Here’s how it applies to different stages of machine learning:
+#### **Is the Loss Function Estimated on Training Data or Test Data?**
+
+The loss function is primarily computed on the training data during the model training process. 
+However, it is also evaluated on the validation and test data to assess model performance. Here’s how it applies to different stages of machine learning:
 
 1. Training Phase (Training Loss)
 During training, the loss function is computed using the training data.
