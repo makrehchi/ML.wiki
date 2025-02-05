@@ -128,5 +128,3 @@ $w_1 := w_1 + \eta (y - \hat{y}) f'(z) x_1$
 
 ### **Conclusion**
 Backpropagation is the **heart of deep learning**. It enables neural networks to **learn from mistakes** by adjusting weights in a systematic way. Understanding how error propagates and how gradients are computed is key to designing and optimizing neural networks.
-
-Would you like me to generate **a visual diagram** to illustrate this concept? 🚀
