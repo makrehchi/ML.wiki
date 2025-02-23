@@ -16,7 +16,7 @@ Answer:
 The task involves labeled data, where past customer purchases serve as historical training data to make predictions.
 A model can be trained using examples of customers who did or did not buy the product, making it a classification problem.
 
-2: Grouping customers into different segments based on purchasing habits → Unsupervised Learning:
+2. Grouping customers into different segments based on purchasing habits → Unsupervised Learning:
 This task does not have predefined labels.
 The goal is to find hidden patterns in data and classify customers into groups without knowing their predefined categories, making it a clustering problem (e.g., using K-Means or Hierarchical Clustering).
 ---------------------------------------------------------------
