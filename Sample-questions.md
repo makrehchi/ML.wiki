@@ -71,3 +71,11 @@ We will check each property for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 
  Final Answer:  
 -  $d_1(x, y) = |x - y|$  is a valid metric.  
+
+--------------------------------------------------------------------
+3. 
+
+![image](https://github.com/user-attachments/assets/ca525632-aa6b-40f6-bf1f-a2aba6d418b5)
+
+
+
