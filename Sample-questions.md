@@ -174,5 +174,4 @@ Thus, the predicted class for $(x_1 = 3, x_2 = 2)$ is +1.
   
 
   where $\alpha$ is the learning rate, $y$ is the true label, and $\hat{y}$ is the prediction.
-
-Would you like an example of weight updates if the prediction was incorrect? 🚀
+---------------------------------
