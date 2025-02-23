@@ -19,7 +19,7 @@ Consider the following two distance functions:
 2.$d_2(x, y) = \frac{(x - y)^2}{1 + |x - y|}$ 
 
 - Determine whether **$d_1$and$d_2$** satisfy the **four properties of a metric**:  
-  1. **Non-negativity**:$d(x, y) \geq 0$ 
+  1. **Non-negativity**: $d(x, y) \geq 0$ 
   2. **Identity of Indiscernibles**:$d(x, y) = 0$if and only if$x = y$ 
   3. **Symmetry**:$d(x, y) = d(y, x)$ 
   4. **Triangle Inequality**:$d(x, z) \leq d(x, y) + d(y, z)$ 
