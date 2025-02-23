@@ -82,4 +82,98 @@ Consider the following training dataset:
 If 𝑘=3 and a new data point (X1=3,X2=3) needs to be classified, Compute the Euclidean distance from the new point to each training example.
 Determine the predicted class using majority voting.
 
+----------------------------------------------------------------------
+4.  Question 23: Perceptron Algorithm
 
+ Question Statement
+- Describe the Perceptron algorithm for binary classification.
+- Suppose a perceptron model uses the decision function:
+
+  $f(x) = \text{sign} (w_1 x_1 + w_2 x_2 + b)$
+
+  Given:
+  - $w_1 = 2$, $w_2 = -1$
+  - Bias $b = 0.5$
+  - Data point $(x_1 = 3, x_2 = 2)$
+
+  Determine the predicted class for this point.
+
+---
+
+## Solution
+
+ Step 1: Understanding the Perceptron Algorithm
+The Perceptron Algorithm is used for binary classification and works as follows:
+
+1. Initialize weights $w$ and bias $b$.
+2. For each training example $(x_1, x_2)$:
+   - Compute the weighted sum:
+
+     $z = w_1 x_1 + w_2 x_2 + b$
+
+   - Apply the sign activation function:
+
+     $
+     f(x) = \begin{cases} 
+     +1, & \text{if } z \geq 0 \\
+     -1, & \text{if } z < 0
+     \end{cases}
+     $
+
+3. Update weights if the prediction is incorrect (not needed for this classification task).
+4. Repeat until convergence or a stopping condition is met.
+
+---
+
+ Step 2: Compute the Perceptron Decision Function
+
+We substitute the given values into the perceptron formula:
+
+$
+z = (2 \times 3) + (-1 \times 2) + 0.5
+$
+
+$
+z = (6) + (-2) + 0.5
+$
+
+$
+z = 4.5
+$
+
+---
+
+ Step 3: Apply the Sign Activation Function
+The perceptron activation function is:
+
+$
+f(x) = \text{sign}(z)
+$
+
+Since $z = 4.5$ is greater than 0, we classify the point as:
+
+$
+f(x) = +1
+$
+
+Thus, the predicted class for $(x_1 = 3, x_2 = 2)$ is +1.
+
+---
+
+ Final Answer:
+- Predicted Class: $+1$  
+- Reasoning: Since $z = 4.5$ is positive, the perceptron assigns it to the class +1.
+
+---
+
+ Additional Notes:
+- If $z$ had been negative, the classification would be $-1$.
+- The Perceptron Learning Rule updates weights as follows:
+
+  $
+  w_i = w_i + \alpha \cdot (y - \hat{y}) \cdot x_i
+  $
+
+  where $\alpha$ is the learning rate, $y$ is the true label, and $\hat{y}$ is the prediction.
+
+Would you like an example of weight updates if the prediction was incorrect? 🚀
