@@ -75,7 +75,11 @@ We will check each property for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 --------------------------------------------------------------------
 3. 
 
-![image](https://github.com/user-attachments/assets/ca525632-aa6b-40f6-bf1f-a2aba6d418b5)
+Consider the following training dataset:
 
+![image](https://github.com/user-attachments/assets/14246540-59d8-49e7-87de-9a6132ffe4d3)
+
+If 𝑘=3 and a new data point (X1=3,X2=3) needs to be classified, Compute the Euclidean distance from the new point to each training example.
+Determine the predicted class using majority voting.
 
 
