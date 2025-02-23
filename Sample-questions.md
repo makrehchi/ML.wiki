@@ -36,7 +36,7 @@ We will **check each property** for \( d(x, y) \).
 1. **Non-negativity:**  
    - Absolute value is always **non-negative**:  
      
-     |x - y| \geq 0, \quad \forall x, y
+     $|x - y| \geq 0, \quad \forall x, y$
    - ✅ **Satisfies this property.**
 
 2. **Identity of Indiscernibles:**  
