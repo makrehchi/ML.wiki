@@ -66,9 +66,9 @@ We will **check each property** for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 
 1. **Non-negativity:**  
    - Since squares are always non-negative,  
-      $$
+      $
      (x - y)^2 \geq 0, \quad 1 + |x - y| > 0
-      $$  
+      $
    - Therefore,  
       $$
      d_2(x, y) = \frac{(x - y)^2}{1 + |x - y|} \geq 0
