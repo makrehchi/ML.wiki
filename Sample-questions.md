@@ -14,7 +14,7 @@ Explain your reasoning.
 #### **Question Statement**  
 Consider the following two distance functions:  
 
-d_1(x, y) = |x - y| 
+d(x, y) = |x - y| 
 
 
 - Determine whether d_1  and  d_2  satisfy the **four properties of a metric**:  
@@ -29,9 +29,9 @@ d_1(x, y) = |x - y|
 
 ### **Solution**  
 
-We will **check each property** for both \( d_1(x, y) \) and \( d_2(x, y) \).
+We will **check each property** for \( d(x, y) \).
 
-#### **Checking \( d_1(x, y) = |x - y| \)**  
+#### **Checking \( d(x, y) = |x - y| \)**  
 
 1. **Non-negativity:**  
    - Absolute value is always **non-negative**:  
