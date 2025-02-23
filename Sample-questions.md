@@ -1,4 +1,5 @@
-1. A retail company wants to analyze customer purchasing behavior to improve product recommendations. They have collected a dataset containing customer transactions, including details such as age, gender, purchase history, and total spending.
+1. 
+A retail company wants to analyze customer purchasing behavior to improve product recommendations. They have collected a dataset containing customer transactions, including details such as age, gender, purchase history, and total spending.
 
 The company wants to:
 
@@ -10,9 +11,9 @@ Explain your reasoning.
 ---------------------------------------------------------------
 2. 
 
- Question 33: Metric vs. Non-Metric Functions  
+Question 33: Metric vs. Non-Metric Functions  
 
- Question Statement  
+Question Statement  
 Consider the following distance function:  
 
 $d_1(x, y) = |x - y|$   
