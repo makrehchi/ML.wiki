@@ -15,7 +15,7 @@ Explain your reasoning.
 #### **Question Statement**  
 Consider the following two distance functions:  
 
-1. $ d_1(x, y) = |x - y| $  
+1. $d_1(x, y) = |x - y|$  
 2. $ d_2(x, y) = \frac{(x - y)^2}{1 + |x - y|} $  
 
 - Determine whether **$ d_1 $ and $ d_2 $** satisfy the **four properties of a metric**:  
