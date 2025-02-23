@@ -205,3 +205,39 @@ Answer: Accuracy can be misleading when one class dominates. A model predicting 
 
 (c) What alternative evaluation metrics would you recommend, and why?
 Answer: Precision, Recall, F1-Score, and AUC-ROC are better because they account for class imbalance.
+
+---------------------------------------
+6. 
+Suppose you are working with a dataset containing a categorical feature "City" with values {New York, Toronto, Paris, Tokyo}.
+Explain two different encoding techniques to convert this feature into numerical form.
+Which technique would you use if there is an inherent order between the categories?
+
+Solution:
+
+1. One-Hot Encoding (OHE)
+One-Hot Encoding creates binary columns for each category.
+If the dataset has N unique categories, OHE creates N binary features (0 or 1).
+Example for the feature "City":
+
+![image](https://github.com/user-attachments/assets/2e974231-8b54-4b04-915c-2a095fbaa3fd)
+
+* Pros: Prevents models from assuming an ordinal relationship between categories.
+* Cons: Creates high-dimensional data if there are many unique categories.
+
+2. Label Encoding (Ordinal Encoding)
+Label Encoding assigns a unique integer to each category:
+![image](https://github.com/user-attachments/assets/9657a712-cd4a-44aa-9c3a-7e81aac6e9a8)
+
+* Pros: Requires less memory, especially useful for high-cardinality features.
+* Cons: Imposes an artificial order that may not exist (e.g., "Toronto" is not more than "New York").
+
+If the categories have a natural order (e.g., "Low", "Medium", "High" for customer priority levels), Label Encoding is the best choice because it preserves ordinal relationships.
+If the categories are nominal (no inherent order, like city names), One-Hot Encoding is preferred to avoid misleading the model.
+
+Two Encoding Techniques:
+* One-Hot Encoding (OHE): Converts categories into binary columns.
+* Label Encoding: Assigns a unique integer to each category.
+Which technique to use for ordered categories? Use Label Encoding when there is a natural ranking (e.g., education levels: Primary < Secondary < College < University).
+
+
+
