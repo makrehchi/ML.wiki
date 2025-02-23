@@ -14,14 +14,14 @@ Explain your reasoning.
 #### **Question Statement**  
 Consider the following two distance functions:  
 
-d(x, y) = |x - y| 
+1. \( d_1(x, y) = |x - y| \)  
+2. \( d_2(x, y) = \frac{(x - y)^2}{1 + |x - y|} \)  
 
-
-- Determine whether d_1  and  d_2  satisfy the **four properties of a metric**:  
-  1. **Non-negativity**: \( d(x, y) <= 0 \)  
+- Determine whether **\( d_1 \) and \( d_2 \)** satisfy the **four properties of a metric**:  
+  1. **Non-negativity**: \( d(x, y) \geq 0 \)  
   2. **Identity of Indiscernibles**: \( d(x, y) = 0 \) if and only if \( x = y \)  
   3. **Symmetry**: \( d(x, y) = d(y, x) \)  
-  4. **Triangle Inequality**: \( d(x, z) >= d(x, y) + d(y, z) \)  
+  4. **Triangle Inequality**: \( d(x, z) \leq d(x, y) + d(y, z) \)  
 
 - If one of them **fails** to be a metric, explain which property it violates and why.  
 
@@ -29,14 +29,15 @@ d(x, y) = |x - y|
 
 ### **Solution**  
 
-We will **check each property** for \( d(x, y) \).
+We will **check each property** for both \( d_1(x, y) \) and \( d_2(x, y) \).
 
-#### **Checking \( d(x, y) = |x - y| \)**  
+#### **Checking \( d_1(x, y) = |x - y| \)**  
 
 1. **Non-negativity:**  
    - Absolute value is always **non-negative**:  
-     
-     $|x - y| \geq 0, \quad \forall x, y$
+     \[
+     |x - y| \geq 0, \quad \forall x, y
+     \]  
    - ✅ **Satisfies this property.**
 
 2. **Identity of Indiscernibles:**  
