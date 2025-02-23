@@ -113,12 +113,11 @@ The Perceptron Algorithm is used for binary classification and works as follows:
 
    - Apply the sign activation function:
 
-     $$
-     f(x) = \begin{cases} 
+     $f(x) = \begin{cases} 
      +1, & \text{if } z \geq 0 \\
      -1, & \text{if } z < 0
-     \end{cases}
-     $$
+     \end{cases}$
+     
 
 3. Update weights if the prediction is incorrect (not needed for this classification task).
 4. Repeat until convergence or a stopping condition is met.
@@ -129,32 +128,32 @@ The Perceptron Algorithm is used for binary classification and works as follows:
 
 We substitute the given values into the perceptron formula:
 
-$
-z = (2 \times 3) + (-1 \times 2) + 0.5
-$
 
-$
-z = (6) + (-2) + 0.5
-$
+$z = (2 \times 3) + (-1 \times 2) + 0.5$
 
-$
-z = 4.5
-$
+
+
+$z = (6) + (-2) + 0.5$
+
+
+
+$z = 4.5$
+
 
 ---
 
  Step 3: Apply the Sign Activation Function
 The perceptron activation function is:
 
-$
-f(x) = \text{sign}(z)
-$
+
+$f(x) = \text{sign}(z)$
+
 
 Since $z = 4.5$ is greater than 0, we classify the point as:
 
-$
-f(x) = +1
-$
+
+$f(x) = +1$
+
 
 Thus, the predicted class for $(x_1 = 3, x_2 = 2)$ is +1.
 
@@ -170,9 +169,9 @@ Thus, the predicted class for $(x_1 = 3, x_2 = 2)$ is +1.
 - If $z$ had been negative, the classification would be $-1$.
 - The Perceptron Learning Rule updates weights as follows:
 
-  $
-  w_i = w_i + \alpha \cdot (y - \hat{y}) \cdot x_i
-  $
+  
+  $w_i = w_i + \alpha \cdot (y - \hat{y}) \cdot x_i$
+  
 
   where $\alpha$ is the learning rate, $y$ is the true label, and $\hat{y}$ is the prediction.
 
