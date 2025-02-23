@@ -36,9 +36,7 @@ We will **check each property** for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 
 1. **Non-negativity:**  
    - Absolute value is always **non-negative**:  
-      $$
-     |x - y| \geq 0, \quad \forall x, y
-      $$  
+      $|x - y| \geq 0, \quad \forall x, y$  
    - ✅ **Satisfies this property.**
 
 2. **Identity of Indiscernibles:**  
@@ -52,9 +50,8 @@ We will **check each property** for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 
 4. **Triangle Inequality:**  
    - The triangle inequality for absolute values states:  
-      $$
-     |x - z| \leq |x - y| + |y - z|
-      $$  
+      $|x - z| \leq |x - y| + |y - z|$
+  
    - Since absolute value follows this rule,  
    - ✅ **Satisfies this property.**
 
@@ -66,40 +63,40 @@ We will **check each property** for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 
 1. **Non-negativity:**  
    - Since squares are always non-negative,  
-      $$
-     (x - y)^2 \geq 0, \quad 1 + |x - y| > 0
-      $$  
+      
+     $(x - y)^2 \geq 0, \quad 1 + |x - y| > 0$
+      
    - Therefore,  
-      $$
-     d_2(x, y) = \frac{(x - y)^2}{1 + |x - y|} \geq 0
-      $$  
+      
+     $d_2(x, y) = \frac{(x - y)^2}{1 + |x - y|} \geq 0$
+      
    - ✅ **Satisfies this property.**
 
 2. **Identity of Indiscernibles:**  
    - If  $x = y$ , then  $(x - y)^2 = 0$ , and thus  
-      $$
-     d_2(x, y) = \frac{0}{1 + 0} = 0
-      $$  
+      
+     $d_2(x, y) = \frac{0}{1 + 0} = 0$
+      
    - However, if  $d_2(x, y) = 0$ , we must check whether it implies  $x = y$ .  
    - Since the numerator  $(x - y)^2 = 0$  only when  $x = y$ ,  
    - ✅ **Satisfies this property.**
 
 3. **Symmetry:**  
    - Since  $(x - y)^2 = (y - x)^2$ ,  
-      $$
-     d_2(x, y) = d_2(y, x)
-      $$  
+      
+     $d_2(x, y) = d_2(y, x)$
+      
    - ✅ **Satisfies this property.**
 
 4. **Triangle Inequality:**  
    - The triangle inequality states:  
-      $$
-     d_2(x, z) \leq d_2(x, y) + d_2(y, z)
-      $$  
+      
+     $d_2(x, z) \leq d_2(x, y) + d_2(y, z)$
+      
    - Consider small values of  $|x - y|$ , where  
-      $$
-     d_2(x, y) \approx \frac{(x - y)^2}{1 + |x - y|}
-      $$  
+      
+     $d_2(x, y) \approx \frac{(x - y)^2}{1 + |x - y|}$
+      
    - In certain cases,  $d_2(x, y)$  may violate the **triangle inequality** because the denominator introduces a **nonlinear scaling effect** that does not guarantee the additive property required for metrics.  
    - ❌ **Fails the triangle inequality.**
 
@@ -111,6 +108,3 @@ We will **check each property** for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 - ** $d_1(x, y) = |x - y|$  is a valid metric.**  
 - ** $d_2(x, y) = \frac{(x - y)^2}{1 + |x - y|}$  is NOT a valid metric because it fails the triangle inequality.**  
 
----
-
-Would you like additional examples or variations of this question? 🚀
