@@ -3,19 +3,19 @@ A retail company wants to analyze customer purchasing behavior to improve produc
 
 The company wants to:
 
-Predict whether a customer will buy a specific product based on their past purchase behavior.
-Group customers into different segments based on their purchasing habits to offer targeted promotions.
+1. Predict whether a customer will buy a specific product based on their past purchase behavior.
+2. Group customers into different segments based on their purchasing habits to offer targeted promotions.
+
 Question:
 Identify whether each task is an example of supervised or unsupervised learning.
 Explain your reasoning.
 
 Answer:
-Predicting whether a customer will buy a specific product → Supervised Learning
 
+1. Predicting whether a customer will buy a specific product → Supervised Learning:
 The task involves labeled data, where past customer purchases serve as historical training data to make predictions.
 A model can be trained using examples of customers who did or did not buy the product, making it a classification problem.
-Grouping customers into different segments based on purchasing habits → Unsupervised Learning
-
+2: Grouping customers into different segments based on purchasing habits → Unsupervised Learning:
 This task does not have predefined labels.
 The goal is to find hidden patterns in data and classify customers into groups without knowing their predefined categories, making it a clustering problem (e.g., using K-Means or Hierarchical Clustering).
 ---------------------------------------------------------------
