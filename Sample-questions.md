@@ -221,13 +221,17 @@ A feature splits the dataset into two subsets:
 - Subset 1: 5 Yes, 1 No  
 - Subset 2: 3 Yes, 3 No  
 
- Tasks:
+Compute the information gain from this split. 
+
+### Solution:
+
+We have to:
+
 1. Compute the entropy of the original dataset.  
 2. Compute the entropy of each subset.  
 3. Compute the weighted entropy after the split.  
 4. Compute the information gain from this split.  
 
-### Solution:
 
  Step 1: Compute the Entropy of the Original Dataset  
 Entropy formula:  
