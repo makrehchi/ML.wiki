@@ -157,17 +157,10 @@ Thus, the predicted class for $(x_1 = 3, x_2 = 2)$ is +1.
 Consider a dataset with highly imbalanced classes (e.g., 95% Class A, 5% Class B).
 
 (a) Suggest two techniques to address this issue.
-Answer:
-
-Resampling Methods: Oversampling the minority class or undersampling the majority class.
-
-Using Alternative Metrics: Precision-Recall, F1-Score, AUC-ROC instead of Accuracy.
 
 (b) Explain why Accuracy is not a good evaluation measure for imbalanced datasets.
-Answer: Accuracy can be misleading when one class dominates. A model predicting only the majority class can achieve high accuracy but perform poorly on minority classes.
 
 (c) What alternative evaluation metrics would you recommend, and why?
-Answer: Precision, Recall, F1-Score, and AUC-ROC are better because they account for class imbalance.
 
 ### Solution:
 
