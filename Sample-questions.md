@@ -11,7 +11,7 @@ Question:
 Identify whether each task is an example of supervised or unsupervised learning.
 Explain your reasoning.
 
-### Answer
+### Answer:
 
 1. Predicting whether a customer will buy a specific product → Supervised Learning:
 The task involves labeled data, where past customer purchases serve as historical training data to make predictions.
@@ -35,7 +35,7 @@ $d_1(x, y) = |x - y|$
 
 - If one of them fails to be a metric, explain which property it violates and why.  
 
-### Solution  
+### Solution:
 
 We will check each property for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 
@@ -94,7 +94,7 @@ Suppose a perceptron model uses the decision function:
   Determine the predicted class for this point.
 
 
-### Solution
+### Solution:
 
  Step 1: Understanding the Perceptron Algorithm
 The Perceptron Algorithm is used for binary classification and works as follows:
@@ -172,7 +172,7 @@ Answer: Accuracy can be misleading when one class dominates. A model predicting 
 (c) What alternative evaluation metrics would you recommend, and why?
 Answer: Precision, Recall, F1-Score, and AUC-ROC are better because they account for class imbalance.
 
-### Solution
+### Solution:
 
 (a) Suggest two techniques to address this issue.
 Answer:
@@ -194,7 +194,7 @@ Suppose you are working with a dataset containing a categorical feature "City" w
 Explain two different encoding techniques to convert this feature into numerical form.
 Which technique would you use if there is an inherent order between the categories?
 
-### Solution
+### Solution:
 
 1. One-Hot Encoding (OHE)
 One-Hot Encoding creates binary columns for each category.
@@ -238,7 +238,7 @@ A feature splits the dataset into two subsets:
 3. Compute the weighted entropy after the split.  
 4. Compute the information gain from this split.  
 
-### Solution  
+### Solution:
 
  Step 1: Compute the Entropy of the Original Dataset  
 Entropy formula:  
@@ -415,7 +415,7 @@ A model is used for fraud detection, and its performance is summarized in the co
 * Compute Sensitivity (Recall) and Specificity.
 * Why might Accuracy be misleading in this case? Suggest a better evaluation measure.
 --------------------
-# Question 9.  
+# Question 10  
 
 A machine learning engineer is evaluating a model's performance using 5-fold cross-validation on a dataset containing 500 samples. The model's performance is assessed using accuracy, and the following accuracy scores are obtained for each fold:
 
@@ -431,7 +431,7 @@ A machine learning engineer is evaluating a model's performance using 5-fold cro
 3. If a stratified k-fold approach were used instead of regular k-fold, what difference would it make?
 
 
-### Solution
+### Solution:
 
  Step 1: Explanation of k-Fold Cross-Validation
 - Concept:  
@@ -483,9 +483,8 @@ Thus:
 3. Standard Deviation: 2%  
 4. Effect of Stratified k-Fold: Maintains class distribution across folds, ensuring fairer model evaluation for imbalanced datasets.
 -----------------
-# Question 10
+# Question 11
 
- Rewritten Question:  
 You have implemented two classification models, Model A and Model B, on the same dataset. The models have the following performance characteristics:  
 
 - Model A:  
@@ -496,12 +495,9 @@ You have implemented two classification models, Model A and Model B, on the same
   - Confidence Interval: 85%  
   - Average Accuracy: 90%  
 
- Question:  
 Which model would you prefer for deployment? Justify your answer by considering both accuracy and confidence factors.  
 
----
-
- Answer:  
+###  Answer:  
 The choice between Model A and Model B depends on the trade-off between accuracy and confidence in performance consistency.
 
  Comparing the Two Models:
