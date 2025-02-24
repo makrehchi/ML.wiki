@@ -37,7 +37,7 @@ $d_1(x, y) = |x - y|$
 
 ### Solution:
 
-We will check each property for both  $d_1(x, y)$  and  $d_2(x, y)$ .
+We will check each property for $d_1(x, y)$.
 
  Checking  $d_1(x, y) = |x - y|$   
 
