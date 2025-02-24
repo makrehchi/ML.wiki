@@ -278,7 +278,7 @@ $H(S_1) = - (0.8333 \times -0.2630) - (0.1667 \times -2.5850)$
 $H(S_1) = (0.2192) + (0.4310) = 0.6502$
 
 Thus, Entropy of Subset 1:  
-$H(S_1) \approx 0.650
+$H(S_1) \approx 0.650$
 
 
  Subset 2 (3 Yes, 3 No)  
