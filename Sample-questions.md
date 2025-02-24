@@ -415,7 +415,7 @@ A model is used for fraud detection, and its performance is summarized in the co
 * Compute Sensitivity (Recall) and Specificity.
 * Why might Accuracy be misleading in this case? Suggest a better evaluation measure.
 --------------------
-# Auestion 9.  
+# Question 9.  
 
 A machine learning engineer is evaluating a model's performance using 5-fold cross-validation on a dataset containing 500 samples. The model's performance is assessed using accuracy, and the following accuracy scores are obtained for each fold:
 
@@ -482,3 +482,36 @@ Thus:
 2. Mean Accuracy: 85%  
 3. Standard Deviation: 2%  
 4. Effect of Stratified k-Fold: Maintains class distribution across folds, ensuring fairer model evaluation for imbalanced datasets.
+-----------------
+# Question 10
+
+ Rewritten Question:  
+You have implemented two classification models, Model A and Model B, on the same dataset. The models have the following performance characteristics:  
+
+- Model A:  
+  - Confidence Interval: 95%  
+  - Average Accuracy: 80%  
+
+- Model B:  
+  - Confidence Interval: 85%  
+  - Average Accuracy: 90%  
+
+ Question:  
+Which model would you prefer for deployment? Justify your answer by considering both accuracy and confidence factors.  
+
+---
+
+ Answer:  
+The choice between Model A and Model B depends on the trade-off between accuracy and confidence in performance consistency.
+
+ Comparing the Two Models:
+- Model A has a higher confidence factor (95%), meaning it is more stable and less likely to vary significantly across different datasets or real-world scenarios. However, its accuracy (80%) is lower.
+- Model B has a higher accuracy (90%), meaning it performs better on average. However, its confidence factor is lower (85%), suggesting that its performance might fluctuate more when applied to new data.
+
+ Preferred Model:
+- If consistency and reliability are the most important factors (e.g., medical diagnosis, fraud detection), Model A might be preferred because it provides a more stable performance even though its accuracy is lower.
+- If maximizing predictive accuracy is the main goal (e.g., recommendation systems, marketing campaigns), Model B is preferable since it achieves higher accuracy.
+
+ Final Decision:
+If the application is high-risk (e.g., medical diagnosis, autonomous driving, security), Model A is safer due to its stability.  
+If the goal is maximizing performance in a lower-risk domain (e.g., product recommendations, advertising, customer segmentation), Model B is the better choice.  
