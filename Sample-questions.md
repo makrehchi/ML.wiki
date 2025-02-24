@@ -363,3 +363,95 @@ Final Answer
 - The information gain is relatively low ($IG = 0.093$), indicating that the split does not reduce uncertainty significantly.
 - A better feature may be needed for more effective classification.
 
+----------------------
+8-
+ Question 13: Conditional Probability & Naïve Bayes
+
+ Question Statement  
+A company wants to classify emails as spam or not spam using the Naïve Bayes classifier. Given the following probabilities:
+
+- $P(\text{Spam}) = 0.3$  
+- $P(\text{Not Spam}) = 0.7$  
+- $P(\text{Contains 'discount'} | \text{Spam}) = 0.8$  
+- $P(\text{Contains 'discount'} | \text{Not Spam}) = 0.2$  
+
+Using Bayes' theorem, calculate:
+
+$
+P(\text{Spam} | \text{Contains 'discount'})
+$
+
+Interpret the result.
+
+---
+
+## Solution
+
+ Step 1: Bayes’ Theorem Formula  
+Bayes' Theorem states:
+
+$
+P(A | B) = \frac{P(B | A) P(A)}{P(B)}
+$
+
+where:
+- $P(\text{Spam} | \text{Contains 'discount'})$ is the probability that an email is spam given that it contains the word "discount".
+- $P(\text{Contains 'discount'} | \text{Spam})$ is the probability that a spam email contains "discount".
+- $P(\text{Spam})$ is the prior probability of an email being spam.
+- $P(\text{Contains 'discount'})$ is the total probability of an email containing "discount".
+
+---
+
+ Step 2: Compute $P(\text{Contains 'discount'})$  
+
+Using the Law of Total Probability:
+
+$
+P(\text{Contains 'discount'}) = P(\text{Contains 'discount'} | \text{Spam}) P(\text{Spam}) + P(\text{Contains 'discount'} | \text{Not Spam}) P(\text{Not Spam})
+$
+
+Substituting values:
+
+$
+P(\text{Contains 'discount'}) = (0.8 \times 0.3) + (0.2 \times 0.7)
+$
+
+$
+= 0.24 + 0.14 = 0.38
+$
+
+---
+
+ Step 3: Compute $P(\text{Spam} | \text{Contains 'discount'})$  
+
+$
+P(\text{Spam} | \text{Contains 'discount'}) = \frac{P(\text{Contains 'discount'} | \text{Spam}) P(\text{Spam})}{P(\text{Contains 'discount'})}
+$
+
+$
+= \frac{(0.8 \times 0.3)}{0.38}
+$
+
+$
+= \frac{0.24}{0.38}
+$
+
+$
+= 0.6316
+$
+
+Thus, $P(\text{Spam} | \text{Contains 'discount'}) \approx 0.632$.
+
+---
+
+ Step 4: Interpretation of the Result  
+- Given that an email contains the word "discount", there is a 63.2% probability that it is spam.
+- The probability of spam increased from 30% (prior probability) to 63.2%, showing that the word "discount" is a strong indicator of spam.
+- However, to make more accurate predictions, we would need additional features (e.g., other words in the email, sender information, etc.).
+
+---
+
+ Final Answer
+1. Total probability of an email containing "discount": $0.38$.  
+2. Probability that an email is spam given it contains "discount": $0.632$ (63.2%).  
+3. Interpretation: The presence of "discount" significantly increases the likelihood of an email being spam.
