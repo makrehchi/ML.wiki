@@ -239,5 +239,140 @@ Two Encoding Techniques:
 * Label Encoding: Assigns a unique integer to each category.
 Which technique to use for ordered categories? Use Label Encoding when there is a natural ranking (e.g., education levels: Primary < Secondary < College < University).
 
+--------------------------
+7.
+ Question 6: Entropy & Information Gain
+
+ Question Statement  
+A dataset has the following class distribution:  
+- Positive (Yes): 8 instances  
+- Negative (No): 4 instances  
+
+A feature splits the dataset into two subsets:  
+- Subset 1: 5 Yes, 1 No  
+- Subset 2: 3 Yes, 3 No  
+
+ Tasks:
+1. Compute the entropy of the original dataset.  
+2. Compute the entropy of each subset.  
+3. Compute the weighted entropy after the split.  
+4. Compute the information gain from this split.  
+
+---
+
+## Solution  
+
+ Step 1: Compute the Entropy of the Original Dataset  
+Entropy formula:  
+
+$H(S) = - p_{\text{Yes}} \log_2 (p_{\text{Yes}}) - p_{\text{No}} \log_2 (p_{\text{No}})$
+
+where:  
+- $p_{\text{Yes}}$ = probability of "Yes" class  
+- $p_{\text{No}}$ = probability of "No" class  
+
+Given:  
+- $p_{\text{Yes}} = \frac{8}{12} = 0.6667$  
+- $p_{\text{No}} = \frac{4}{12} = 0.3333$  
+
+Now, compute entropy:
+
+$H(S) = - (0.6667 \log_2 0.6667) - (0.3333 \log_2 0.3333)$
+
+Using logarithm values:  
+- $\log_2 0.6667 \approx -0.5849$  
+- $\log_2 0.3333 \approx -1.5850$  
+
+$H(S) = - (0.6667 \times -0.5849) - (0.3333 \times -1.5850)$
+
+$H(S) = (0.3899) + (0.5283) = 0.9182$
+
+Thus, Entropy of the original dataset:  
+$H(S) \approx 0.918$
+
+---
+
+ Step 2: Compute the Entropy of Each Subset  
+
+ Subset 1 (5 Yes, 1 No)  
+- $p_{\text{Yes}} = \frac{5}{6} = 0.8333$  
+- $p_{\text{No}} = \frac{1}{6} = 0.1667$  
+
+$H(S_1) = - (0.8333 \log_2 0.8333) - (0.1667 \log_2 0.1667)$
+
+Using logarithm values:  
+- $\log_2 0.8333 \approx -0.2630$  
+- $\log_2 0.1667 \approx -2.5850$  
+
+$H(S_1) = - (0.8333 \times -0.2630) - (0.1667 \times -2.5850)$
+
+$H(S_1) = (0.2192) + (0.4310) = 0.6502$
+
+Thus, Entropy of Subset 1:  
+$H(S_1) \approx 0.650
+
+
+---
+
+ Subset 2 (3 Yes, 3 No)  
+- $p_{\text{Yes}} = \frac{3}{6} = 0.5$  
+- $p_{\text{No}} = \frac{3}{6} = 0.5$  
+
+$H(S_2) = - (0.5 \log_2 0.5) - (0.5 \log_2 0.5)$
+
+Since $\log_2 0.5 = -1$,
+
+$H(S_2) = - (0.5 \times -1) - (0.5 \times -1) = 0.5 + 0.5 = 1.000$
+
+Thus, Entropy of Subset 2:  
+$H(S_2) = 1.000$
+
+---
+
+ Step 3: Compute the Weighted Entropy After Split  
+
+Weighted Entropy Formula:  
+
+$H(S_{\text{split}}) = \frac{|S_1|}{|S|} H(S_1) + \frac{|S_2|}{|S|} H(S_2)$
+
+- $|S_1| = 6$, $|S_2| = 6$, $|S| = 12$  
+- $\frac{6}{12} = 0.5$  
+
+$H(S_{\text{split}}) = (0.5 \times 0.650) + (0.5 \times 1.000)$
+
+$H(S_{\text{split}}) = 0.325 + 0.500 = 0.825$
+
+Thus, Weighted Entropy After Split:  
+$H(S_{\text{split}}) = 0.825$
+
+---
+
+ Step 4: Compute Information Gain  
+
+Information Gain Formula:  
+
+$IG = H(S) - H(S_{\text{split}})$
+
+$IG = 0.918 - 0.825$
+
+$IG = 0.093$
+
+Thus, Information Gain from the split:  
+$IG \approx 0.093$
+
+---
+
+## Final Answer
+1. Entropy of original dataset: $0.918$  
+2. Entropy of Subset 1: $0.650$  
+3. Entropy of Subset 2: $1.000$  
+4. Weighted entropy after split: $0.825$  
+5. Information gain from the split: $0.093$  
+
+---
+
+ Conclusion
+- The information gain is relatively low ($IG = 0.093$), indicating that the split does not reduce uncertainty significantly.
+- A better feature may be needed for more effective classification.
 
 
