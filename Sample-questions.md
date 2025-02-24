@@ -258,7 +258,6 @@ A feature splits the dataset into two subsets:
 3. Compute the weighted entropy after the split.  
 4. Compute the information gain from this split.  
 
-
 Solution  
 
  Step 1: Compute the Entropy of the Original Dataset  
@@ -289,9 +288,7 @@ $H(S) = (0.3899) + (0.5283) = 0.9182$
 Thus, Entropy of the original dataset:  
 $H(S) \approx 0.918$
 
----
-
- Step 2: Compute the Entropy of Each Subset  
+Step 2: Compute the Entropy of Each Subset  
 
  Subset 1 (5 Yes, 1 No)  
 - $p_{\text{Yes}} = \frac{5}{6} = 0.8333$  
@@ -355,18 +352,14 @@ $IG = 0.093$
 Thus, Information Gain from the split:  
 $IG \approx 0.093$
 
-
-
-## Final Answer
+Final Answer
 1. Entropy of original dataset: $0.918$  
 2. Entropy of Subset 1: $0.650$  
 3. Entropy of Subset 2: $1.000$  
 4. Weighted entropy after split: $0.825$  
 5. Information gain from the split: $0.093$  
 
-
  Conclusion
 - The information gain is relatively low ($IG = 0.093$), indicating that the split does not reduce uncertainty significantly.
 - A better feature may be needed for more effective classification.
-
 
