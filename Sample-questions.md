@@ -37,9 +37,7 @@ $d_1(x, y) = |x - y|$
 
 ### Solution:
 
-We will check each property for $d_1(x, y)$.
-
- Checking  $d_1(x, y) = |x - y|$   
+We will check each property for $d_1(x, y) = |x - y|$   
 
 1. Non-negativity:  
    - Absolute value is always non-negative:  
