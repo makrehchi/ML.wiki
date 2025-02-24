@@ -414,3 +414,71 @@ A model is used for fraud detection, and its performance is summarized in the co
 * Compute Accuracy.
 * Compute Sensitivity (Recall) and Specificity.
 * Why might Accuracy be misleading in this case? Suggest a better evaluation measure.
+--------------------
+# Auestion 9.  
+
+A machine learning engineer is evaluating a model's performance using 5-fold cross-validation on a dataset containing 500 samples. The model's performance is assessed using accuracy, and the following accuracy scores are obtained for each fold:
+
+- Fold 1: 85%  
+- Fold 2: 82%  
+- Fold 3: 88%  
+- Fold 4: 84%  
+- Fold 5: 86%  
+
+ Tasks:
+1. Explain the concept of k-fold cross-validation and its advantages.
+2. Compute the mean accuracy and the standard deviation of the model’s performance across the 5 folds.
+3. If a stratified k-fold approach were used instead of regular k-fold, what difference would it make?
+
+
+### Solution
+
+ Step 1: Explanation of k-Fold Cross-Validation
+- Concept:  
+  k-Fold Cross-Validation is a technique used to assess a model’s performance by dividing the dataset into k equal parts (folds). The model is trained on k-1 folds and tested on the remaining fold. This process is repeated k times, with each fold serving as the test set once. The final performance metric is the average score across all k iterations.
+  
+- Advantages:
+  1. Reduces variance in performance estimates compared to a single train-test split.
+  2. Ensures the model is tested on different subsets of the data.
+  3. More reliable for small datasets since all data points contribute to training and validation.
+
+ Step 2: Compute Mean Accuracy and Standard Deviation
+The accuracy values from each fold are:
+
+$A_1 = 85\%, \quad A_2 = 82\%, \quad A_3 = 88\%, \quad A_4 = 84\%, \quad A_5 = 86\%$
+
+ (a) Mean Accuracy
+The mean accuracy is given by:
+
+$\mu = \frac{A_1 + A_2 + A_3 + A_4 + A_5}{5}$
+
+$\mu = \frac{85 + 82 + 88 + 84 + 86}{5}$
+
+$\mu = \frac{425}{5} = 85\%$
+
+ (b) Standard Deviation
+The standard deviation \( \sigma \) is given by:
+
+$\sigma = \sqrt{\frac{1}{k} \sum_{i=1}^{k} (A_i - \mu)^2}$
+
+$\sigma = \sqrt{\frac{(85-85)^2 + (82-85)^2 + (88-85)^2 + (84-85)^2 + (86-85)^2}{5}}$
+
+$= \sqrt{\frac{0 + 9 + 9 + 1 + 1}{5}}$
+
+$= \sqrt{\frac{20}{5}} = \sqrt{4} = 2$
+
+Thus:
+- Mean Accuracy: 85%
+- Standard Deviation: 2%
+
+ Step 3: Effect of Using Stratified k-Fold
+- Regular k-Fold: The dataset is split randomly into k folds without considering class distribution.  
+- Stratified k-Fold: Ensures each fold maintains the same class distribution as the original dataset.  
+- Impact: Stratified k-Fold is useful for imbalanced datasets because it prevents scenarios where one fold may have more instances of a particular class, leading to biased evaluations.
+
+
+ Final Answer
+1. k-Fold Cross-Validation Concept & Benefits: Helps in model evaluation by dividing the dataset into k folds and reducing variance in performance estimation.  
+2. Mean Accuracy: 85%  
+3. Standard Deviation: 2%  
+4. Effect of Stratified k-Fold: Maintains class distribution across folds, ensuring fairer model evaluation for imbalanced datasets.
