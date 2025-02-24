@@ -365,9 +365,7 @@ Final Answer
 
 ----------------------
 8-
- Question 13: Conditional Probability & Naïve Bayes
-
- Question Statement  
+   
 A company wants to classify emails as spam or not spam using the Naïve Bayes classifier. Given the following probabilities:
 
 - $P(\text{Spam}) = 0.3$  
@@ -375,13 +373,11 @@ A company wants to classify emails as spam or not spam using the Naïve Bayes cl
 - $P(\text{Contains 'discount'} | \text{Spam}) = 0.8$  
 - $P(\text{Contains 'discount'} | \text{Not Spam}) = 0.2$  
 
+Solution
+
 Using Bayes' theorem, calculate:
 
 $P(\text{Spam} | \text{Contains 'discount'})$
-
-Interpret the result.
-
-Solution
 
  Step 1: Bayes’ Theorem Formula  
 Bayes' Theorem states:
