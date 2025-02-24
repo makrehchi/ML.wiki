@@ -105,10 +105,11 @@ The Perceptron Algorithm is used for binary classification and works as follows:
 
    - Apply the sign activation function:
 
-     $f(x) = \begin{cases} 
+     $$
+     f(x) = \begin{cases} 
      +1, & \text{if } z \geq 0 \\
      -1, & \text{if } z < 0
-     \end{cases}$
+     \end{cases}$$
      
 
 3. Update weights if the prediction is incorrect (not needed for this classification task).
