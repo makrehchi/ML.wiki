@@ -11,7 +11,7 @@ Question:
 Identify whether each task is an example of supervised or unsupervised learning.
 Explain your reasoning.
 
-Answer:
+### Answer
 
 1. Predicting whether a customer will buy a specific product → Supervised Learning:
 The task involves labeled data, where past customer purchases serve as historical training data to make predictions.
@@ -21,11 +21,8 @@ A model can be trained using examples of customers who did or did not buy the pr
 This task does not have predefined labels.
 The goal is to find hidden patterns in data and classify customers into groups without knowing their predefined categories, making it a clustering problem (e.g., using K-Means or Hierarchical Clustering).
 ---------------------------------------------------------------
-2. 
-
-Question 33: Metric vs. Non-Metric Functions  
-
-Question Statement  
+# Question 2. 
+ 
 Consider the following distance function:  
 
 $d_1(x, y) = |x - y|$   
@@ -38,9 +35,7 @@ $d_1(x, y) = |x - y|$
 
 - If one of them fails to be a metric, explain which property it violates and why.  
 
----
-
- Solution  
+### Solution  
 
 We will check each property for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 
@@ -74,7 +69,7 @@ We will check each property for both  $d_1(x, y)$  and  $d_2(x, y)$ .
 -  $d_1(x, y) = |x - y|$  is a valid metric.  
 
 --------------------------------------------------------------------
-3. 
+# Question 3. 
 
 Consider the following training dataset:
 
@@ -84,11 +79,10 @@ If 𝑘=3 and a new data point (X1=3,X2=3) needs to be classified, Compute the E
 Determine the predicted class using majority voting.
 
 ----------------------------------------------------------------------
-4.  Question 23: Perceptron Algorithm
+# Question 4. 
 
- Question Statement
-- Describe the Perceptron algorithm for binary classification.
-- Suppose a perceptron model uses the decision function:
+
+Suppose a perceptron model uses the decision function:
 
   $f(x) = \text{sign} (w_1 x_1 + w_2 x_2 + b)$
 
@@ -99,9 +93,8 @@ Determine the predicted class using majority voting.
 
   Determine the predicted class for this point.
 
----
 
-## Solution
+### Solution
 
  Step 1: Understanding the Perceptron Algorithm
 The Perceptron Algorithm is used for binary classification and works as follows:
@@ -123,25 +116,15 @@ The Perceptron Algorithm is used for binary classification and works as follows:
 3. Update weights if the prediction is incorrect (not needed for this classification task).
 4. Repeat until convergence or a stopping condition is met.
 
----
 
  Step 2: Compute the Perceptron Decision Function
 
 We substitute the given values into the perceptron formula:
 
-
 $z = (2 \times 3) + (-1 \times 2) + 0.5$
-
-
-
 $z = (6) + (-2) + 0.5$
-
-
-
 $z = 4.5$
 
-
----
 
  Step 3: Apply the Sign Activation Function
 The perceptron activation function is:
@@ -158,13 +141,9 @@ $f(x) = +1$
 
 Thus, the predicted class for $(x_1 = 3, x_2 = 2)$ is +1.
 
----
-
  Final Answer:
 - Predicted Class: $+1$  
 - Reasoning: Since $z = 4.5$ is positive, the perceptron assigns it to the class +1.
-
----
 
  Additional Notes:
 - If $z$ had been negative, the classification would be $-1$.
@@ -176,7 +155,8 @@ Thus, the predicted class for $(x_1 = 3, x_2 = 2)$ is +1.
 
   where $\alpha$ is the learning rate, $y$ is the true label, and $\hat{y}$ is the prediction.
 ---------------------------------
-5. 
+# Question 5. 
+
 Consider a dataset with highly imbalanced classes (e.g., 95% Class A, 5% Class B).
 
 (a) Suggest two techniques to address this issue.
@@ -192,7 +172,7 @@ Answer: Accuracy can be misleading when one class dominates. A model predicting 
 (c) What alternative evaluation metrics would you recommend, and why?
 Answer: Precision, Recall, F1-Score, and AUC-ROC are better because they account for class imbalance.
 
-Solution:
+### Solution
 
 (a) Suggest two techniques to address this issue.
 Answer:
@@ -208,12 +188,13 @@ Answer: Accuracy can be misleading when one class dominates. A model predicting 
 Answer: Precision, Recall, F1-Score, and AUC-ROC are better because they account for class imbalance.
 
 ---------------------------------------
-6. 
+# Question 6. 
+
 Suppose you are working with a dataset containing a categorical feature "City" with values {New York, Toronto, Paris, Tokyo}.
 Explain two different encoding techniques to convert this feature into numerical form.
 Which technique would you use if there is an inherent order between the categories?
 
-Solution:
+### Solution
 
 1. One-Hot Encoding (OHE)
 One-Hot Encoding creates binary columns for each category.
@@ -241,10 +222,8 @@ Two Encoding Techniques:
 Which technique to use for ordered categories? Use Label Encoding when there is a natural ranking (e.g., education levels: Primary < Secondary < College < University).
 
 --------------------------
-7.
- Question 6: Entropy & Information Gain
+# Question 7. 
 
- Question Statement  
 A dataset has the following class distribution:  
 - Positive (Yes): 8 instances  
 - Negative (No): 4 instances  
@@ -259,7 +238,7 @@ A feature splits the dataset into two subsets:
 3. Compute the weighted entropy after the split.  
 4. Compute the information gain from this split.  
 
-Solution  
+### Solution  
 
  Step 1: Compute the Entropy of the Original Dataset  
 Entropy formula:  
@@ -365,7 +344,7 @@ Final Answer
 - A better feature may be needed for more effective classification.
 
 ----------------------
-8-
+# Question 8. 
    
 A company wants to classify emails as spam or not spam using the Naïve Bayes classifier. Given the following probabilities:
 
@@ -374,7 +353,7 @@ A company wants to classify emails as spam or not spam using the Naïve Bayes cl
 - $P(\text{Contains 'discount'} | \text{Spam}) = 0.8$  
 - $P(\text{Contains 'discount'} | \text{Not Spam}) = 0.2$  
 
-Solution
+### Solution:
 
 Using Bayes' theorem, calculate:
 
