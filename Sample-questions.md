@@ -404,3 +404,13 @@ Thus, $P(\text{Spam} | \text{Contains 'discount'}) \approx 0.632$.
 1. Total probability of an email containing "discount": $0.38$.  
 2. Probability that an email is spam given it contains "discount": $0.632$ (63.2%).  
 3. Interpretation: The presence of "discount" significantly increases the likelihood of an email being spam.
+
+------------
+# Question 9.
+
+A model is used for fraud detection, and its performance is summarized in the confusion matrix below:
+![image](https://github.com/user-attachments/assets/f5e8c58e-7591-41d0-b0d0-5cc231ca549e)
+
+* Compute Accuracy.
+* Compute Sensitivity (Recall) and Specificity.
+* Why might Accuracy be misleading in this case? Suggest a better evaluation measure.
