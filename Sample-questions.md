@@ -258,9 +258,8 @@ A feature splits the dataset into two subsets:
 3. Compute the weighted entropy after the split.  
 4. Compute the information gain from this split.  
 
----
 
-## Solution  
+Solution  
 
  Step 1: Compute the Entropy of the Original Dataset  
 Entropy formula:  
@@ -312,8 +311,6 @@ Thus, Entropy of Subset 1:
 $H(S_1) \approx 0.650
 
 
----
-
  Subset 2 (3 Yes, 3 No)  
 - $p_{\text{Yes}} = \frac{3}{6} = 0.5$  
 - $p_{\text{No}} = \frac{3}{6} = 0.5$  
@@ -327,7 +324,6 @@ $H(S_2) = - (0.5 \times -1) - (0.5 \times -1) = 0.5 + 0.5 = 1.000$
 Thus, Entropy of Subset 2:  
 $H(S_2) = 1.000$
 
----
 
  Step 3: Compute the Weighted Entropy After Split  
 
@@ -345,7 +341,6 @@ $H(S_{\text{split}}) = 0.325 + 0.500 = 0.825$
 Thus, Weighted Entropy After Split:  
 $H(S_{\text{split}}) = 0.825$
 
----
 
  Step 4: Compute Information Gain  
 
@@ -360,7 +355,7 @@ $IG = 0.093$
 Thus, Information Gain from the split:  
 $IG \approx 0.093$
 
----
+
 
 ## Final Answer
 1. Entropy of original dataset: $0.918$  
@@ -369,7 +364,6 @@ $IG \approx 0.093$
 4. Weighted entropy after split: $0.825$  
 5. Information gain from the split: $0.093$  
 
----
 
  Conclusion
 - The information gain is relatively low ($IG = 0.093$), indicating that the split does not reduce uncertainty significantly.
